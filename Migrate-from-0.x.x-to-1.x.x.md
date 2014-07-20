@@ -1,0 +1,64 @@
+# How to migrate from 0.x.x to 1.x.x version
+
+## 1. Rename directives
+- ng-file-select -> nv-file-select
+- ng-file-drop -> nv-file-drop
+- ng-file-over -> nv-file-over
+
+## 2. Rename service
+$fileUploader -> FileUploader
+
+## 3. New syntax of using directives
+```html
+<element nv-file-drop uploader="{Object}" options="{Object}" filters="{String}"></element>
+<element nv-file-select uploader="{Object}" options="{Object}" filters="{String}"></element>
+<element nv-file-over uploader="{Object}" over-class="{String}"></element>
+```
+
+## 4. New syntax of filters
+```js
+uploader.filters.push({
+    name: 'filterName',
+    fn: function(item /*{File|FileLikeObject}*/, options) {
+        // ...
+    }
+});
+```
+
+## 5. Callbacks instead events
+```js
+// --------------------
+uploader.bind('afteraddingfile', function(event, item) {});
+uploader.onAfterAddingFile = function(item) {};
+// --------------------
+uploader.bind('afteraddingall', function(event, item) {});
+uploader.onAfterAddingAll = function(item) {};
+// --------------------
+uploader.bind('whenaddingfilefailed', function(event, item) {});
+uploader.onWhenAddingFileFailed = function(item /*{File|FileLikeObject}*/, filter, options) {};
+// --------------------
+uploader.bind('beforeupload', function(event, item) {});
+uploader.onBeforeUploadItem = function(item) {};
+// --------------------
+uploader.bind('progress', function(event, item, progress) {});
+uploader.onProgressItem = function(item, progress) {};
+// --------------------
+uploader.bind('progressall', function(event, progress) {});
+uploader.onProgressAll = function(progress) {};
+// --------------------
+uploader.bind('success', function(event, xhr, item, response) {});
+uploader.onSuccessItem = function(item, response, status, headers) {};
+// --------------------
+uploader.bind('error', function(event, xhr, item, response) {});
+uploader.onErrorItem = function(item, response, status, headers) {};
+// --------------------
+uploader.bind('cancel', function(event, xhr, item, response) {});
+uploader.onCancelItem = function(item, response, status, headers) {};
+// --------------------
+uploader.bind('complete', function(event, xhr, item, response) {});
+uploader.onCompleteItem = function(item, response, status, headers) {};
+// --------------------
+uploader.bind('completeall', function(event) {});
+uploader.onCompleteAll = function() {};
+// --------------------
+```
