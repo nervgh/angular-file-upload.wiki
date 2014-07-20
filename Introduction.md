@@ -16,3 +16,21 @@ When files are selected or dropped into the component, one or more filters are a
 
 ## Services
 + **FileUploader**. Manages the upload queue and the uploading of files.
+
+# Usage
+Simple use looks like this:
+```html
+<div ng-controller="AppController">
+    <input type="file" nv-file-select uploader="uploader"/>
+    <ul>
+        <li ng-repeat="item in uploader.queue">{{ item.file.name }}</li>
+    </ul>
+</div>
+```
+```js
+angular
+    .module('angularFileUpload', [])
+    .controller('AppController', function($scope, FileUploader) {
+        $scope.uploader = new FileUploader();
+    });
+```
