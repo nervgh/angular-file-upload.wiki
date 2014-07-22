@@ -28,8 +28,8 @@ uploader.filters.push({
 ## 5. Callbacks instead events
 ```js
 // --------------------
-uploader.bind('afteraddingfile', function(event, item) {});
-uploader.onAfterAddingFile = function(item) {};
+uploader.bind('afteraddingfile', function(event, item) {}); // earlier
+uploader.onAfterAddingFile = function(item) {}; // now
 // --------------------
 uploader.bind('afteraddingall', function(event, item) {});
 uploader.onAfterAddingAll = function(item) {};
