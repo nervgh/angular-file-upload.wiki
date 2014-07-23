@@ -8,14 +8,20 @@
 ## 2. Rename service
 $fileUploader -> FileUploader
 
-## 3. New syntax of using directives
+## 3. The `$fileUploader.create()` method was removed
+```js
+var uploader = $fileUploader.create(); // EARLY
+var uploader = new FileUploader(); // NOW
+```
+
+## 4. New syntax of using directives
 ```html
 <element nv-file-drop uploader="{Object}" options="{Object}" filters="{String}"></element>
 <element nv-file-select uploader="{Object}" options="{Object}" filters="{String}"></element>
 <element nv-file-over uploader="{Object}" over-class="{String}"></element>
 ```
 
-## 4. New syntax of filters
+## 5. New syntax of filters
 ```js
 uploader.filters.push({
     name: 'filterName',
@@ -25,11 +31,11 @@ uploader.filters.push({
 });
 ```
 
-## 5. Callbacks instead events
+## 6. Callbacks instead events
 ```js
 // --------------------
-uploader.bind('afteraddingfile', function(event, item) {}); // earlier
-uploader.onAfterAddingFile = function(item) {}; // now
+uploader.bind('afteraddingfile', function(event, item) {}); // EARLY
+uploader.onAfterAddingFile = function(item) {}; // NOW
 // --------------------
 uploader.bind('afteraddingall', function(event, item) {});
 uploader.onAfterAddingAll = function(item) {};
