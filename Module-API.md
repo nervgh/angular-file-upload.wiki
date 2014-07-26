@@ -10,8 +10,8 @@ The attribute **uploader** must be a instance of FileUploader.<br/>
 The attribute **options** may be a `{FileItem}` options or custom properties.<br/>
 The attribute **filters** may be `{String}` that contains filter names separated by `,`. For example: `'filterName1, filterName2'`. These filters must be predefined:
 ```js
-uploader.filters.push({name:'filterName1', fn:function(){}});
-uploader.filters.push({name:'filterName2', fn:function(){}});
+uploader.filters.push({name:'filterName1', fn:function() {/* your code here */}});
+uploader.filters.push({name:'filterName2', fn:function() {/* your code here */}});
 ```
 + nv-file-select
 ```html
