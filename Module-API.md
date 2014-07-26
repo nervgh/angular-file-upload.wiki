@@ -105,12 +105,12 @@ uploader.filters.push({name:'filterName2', fn:function(){}});
 - **cancel** `function() {`: Cancels uploading of this file
 
 ### Callbacks
-- **onBeforeUpload** `function(item) {`: Fires before uploading an item.
-- **onProgress** `function(item, progress) {`: On file upload progress.
-- **onSuccess** `function(item, response, status, headers) {`: On file successfully uploaded
-- **onError** `function(item, response, status, headers) {`: On upload error
-- **onCancel** `function(item, response, status, headers) {` - On cancel uploading
-- **onComplete** `function(item, response, status, headers) {`: On file upload complete (independently of the sucess of the operation)
+- **onBeforeUpload** `function() {`: Fires before uploading an item.
+- **onProgress** `function(progress) {`: On file upload progress.
+- **onSuccess** `function(response, status, headers) {`: On file successfully uploaded
+- **onError** `function(response, status, headers) {`: On upload error
+- **onCancel** `function(response, status, headers) {` - On cancel uploading
+- **onComplete** `function(response, status, headers) {`: On file upload complete (independently of the sucess of the operation)
 
 # Filters
 
