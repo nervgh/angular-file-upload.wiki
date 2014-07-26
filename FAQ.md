@@ -25,3 +25,21 @@ item.onBeforeUpload(function() {/* your code here */});
 
 #### 3. I need custom options. Are there they?
 Yes. See [directives API](https://github.com/nervgh/angular-file-upload/wiki/Module-API#directives).
+
+#### 4. "No file chosen" or "Re-add same file"
+By default the `value` property of input element cleared after selection of files if the input have `multiple` attribute. If you do not clean this property then "change" event will not be fired if you select same file.
+You can manage this behavior:
+* Using `multiple` attribute
+```html
+<!-- will be cleared -->
+<input type="file" nv-file-select uploader="{FileUploader}" multiple/>
+<!-- won't be cleared -->
+<input type="file" nv-file-select uploader="{FileUploader}"/>
+```
+* Override js function
+```js
+FileUploader.FileSelect.prototype.isEmptyAfterSelection = function() {
+    return {Boolean}; // true|false
+};
+```
+See [this function](https://github.com/nervgh/angular-file-upload/blob/v1.0.2/src/module.js#L1036) and [change handler](https://github.com/nervgh/angular-file-upload/blob/v1.0.2/src/module.js#L1053).
