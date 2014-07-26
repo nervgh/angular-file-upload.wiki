@@ -15,8 +15,13 @@ var uploader = $scope.uploader = new FileUploader({
 });
 ```
 
-#### 2. How to update options dynamically?
-See this [comment](https://github.com/nervgh/angular-file-upload/issues/97#issuecomment-39248062)
+#### 2. How to update FileItem options before uploading?
+You can use [uploader callback](https://github.com/nervgh/angular-file-upload/wiki/Module-API#callbacks) or [item callback](https://github.com/nervgh/angular-file-upload/wiki/Module-API#callbacks-1):
+```js
+uploader.onBeforeUploadItem(function(item) {/* your code here */});
+// or
+item.onBeforeUpload(function() {/* your code here */});
+```
 
 #### 3. I need custom options. Are there they?
-See this [comment](https://github.com/nervgh/angular-file-upload/pull/104#issuecomment-39887419)
+Yes. See [directives API](https://github.com/nervgh/angular-file-upload/wiki/Module-API#directives).
