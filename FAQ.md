@@ -43,3 +43,47 @@ FileUploader.FileSelect.prototype.isEmptyAfterSelection = function() {
 };
 ```
 See [this function](https://github.com/nervgh/angular-file-upload/blob/v1.0.2/src/module.js#L1036) and [change handler](https://github.com/nervgh/angular-file-upload/blob/v1.0.2/src/module.js#L1053).
+
+#### 5. How I can modify native methods or add new features to FileUploader?
++ You can modify instance of `{FileUploader}`. In this case your changes will be applied only for current uploader:
+```js
+var uploader = new FileUploader();
+uploader.yourMethod = function() {/*code here*/};
+```
++ You can extend the prototype of `{FileUploader}`. In this case your changes will be applied to all instances of `{FileUploader}`:
+```js
+.config(['$provide', function($provide) {
+    $provide.decorator('FileUploader', ['$delegate', function(FileUploader) {
+        // $delegate is FileUploader
+
+        // add new method
+        FileUploader.prototype.yourMethod = function() {/*code*/};
+
+        // override default over class ("nv-file-over")
+        FileUploader.FileOver.prototype.overClass = 'your-class-name';
+
+        return FileUploader;
+    }])
+}])
+```
++ You can create own `{YourUploader}` class using javascript inheritance and the helper function. In this case your changes will be applied to all instances of `{YourUploader}`:
+```js
+.factory('YourUploader', ['FileUploader', function(FileUploader) {
+    // The inheritance. See https://github.com/nervgh/angular-file-upload/blob/v1.0.2/src/module.js#L686
+    FileUploader.inherit(YourUploader, FileUploader);
+
+    function YourUploader(options) {
+        YourUploader.super_.apply(this, arguments);
+    }
+
+    // create new method
+    YourUploader.prototype.yourMethod = function() {/*code*/};
+
+    return YourUploader;
+}])
+
+.controller('AppController', ['$scope', 'YourUploader', function($scope, YourUploader) {
+    var uploader = $scope.uploader = new YourUploader();
+    console.info('uploader', uploader);
+}])
+```
