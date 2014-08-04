@@ -1,27 +1,30 @@
-# How to migrate from 0.x.x to 1.x.x version
+# How to migrate from version 0.x.x to 1.x.x
 
 ## 1. Rename directives
-- ng-file-select -> nv-file-select
-- ng-file-drop -> nv-file-drop
-- ng-file-over -> nv-file-over
+- `ng-file-select` -> `nv-file-select`
+- `ng-file-drop` -> `nv-file-drop`
+- `ng-file-over` -> `nv-file-over`
 
 ## 2. Rename service
-$fileUploader -> FileUploader
+`$fileUploader` -> `FileUploader`
 
-## 3. The `$fileUploader.create()` method was removed
+## 3. The `$fileUploader.create()` method has been removed
+
+`FileUploader` is now an angular factory meaning the syntax for creating an uploader has changed:
+
 ```js
-var uploader = $fileUploader.create(); // EARLY
+var uploader = $fileUploader.create(); // BEFORE
 var uploader = new FileUploader(); // NOW
 ```
 
-## 4. New syntax of using directives
+## 4. New syntax for directives
 ```html
 <element nv-file-drop uploader="{Object}" options="{Object}" filters="{String}"></element>
 <element nv-file-select uploader="{Object}" options="{Object}" filters="{String}"></element>
 <element nv-file-over uploader="{Object}" over-class="{String}"></element>
 ```
 
-## 5. New syntax of filters
+## 5. New syntax for filters
 ```js
 uploader.filters.push({
     name: 'filterName',
@@ -31,7 +34,7 @@ uploader.filters.push({
 });
 ```
 
-## 6. Callbacks instead events
+## 6. Callbacks instead of events
 ```js
 // --------------------
 uploader.bind('afteraddingfile', function(event, item) {}); // EARLY
