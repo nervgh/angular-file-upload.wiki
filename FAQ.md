@@ -87,3 +87,10 @@ uploader.yourMethod = function() {/*code here*/};
     console.info('uploader', uploader);
 }])
 ```
+
+#### 6. How can I upload the cropped or resized image?
+You need convert preview in [Blob](https://developer.mozilla.org/en-US/docs/Web/API/Blob) object.<br/>
+See [#207](https://github.com/nervgh/angular-file-upload/issues/207), [#208](https://github.com/nervgh/angular-file-upload/issues/208)
+
+#### 7. How do I add in the queue previously uploaded files?
+See [#211](https://github.com/nervgh/angular-file-upload/issues/211)
