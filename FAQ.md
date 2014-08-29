@@ -16,7 +16,7 @@ var uploader = $scope.uploader = new FileUploader({
 ```
 
 #### 2. How to update FileItem options before uploading?
-You can use [uploader callback](https://github.com/nervgh/angular-file-upload/wiki/Module-API#callbacks) or [item callback](https://github.com/nervgh/angular-file-upload/wiki/Module-API#callbacks-1):
+`{FileItem}`created when a file is added to queue. In this moment uploader options will be copied to him. You can use [uploader callback](https://github.com/nervgh/angular-file-upload/wiki/Module-API#callbacks) or [item callback](https://github.com/nervgh/angular-file-upload/wiki/Module-API#callbacks-1):
 ```js
 uploader.onBeforeUploadItem(function(item) {/* your code here */});
 // or
