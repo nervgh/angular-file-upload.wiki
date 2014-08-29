@@ -1,7 +1,7 @@
 # About
 **Angular File Upload** is a module for the [AngularJS](http://angularjs.org/) framework. Supports drag-n-drop upload, upload progress, validation filters and a file upload queue. It supports native HTML5 uploads, but degrades to a legacy iframe upload method for older browsers. Works with any server side platform which supports standard HTML form uploads.
 
-When files are selected or dropped into the component, one or more filters are applied. Files which pass all filters are added to the queue and are ready to be uploaded.
+When files are selected or dropped into the component, one or more filters are applied. Files which pass all filters are added to the queue. When file is added to the queue, for him is created instance of `{FileItem}` and uploader options are copied into this object. After, items in the queue (FileItems) are ready for uploading.
 
 # Requires
 - The [AngularJS](https://github.com/angular/angular.js) framework
@@ -22,9 +22,12 @@ Simple use looks like this:
 ```html
 <div ng-app="app">
     <div ng-controller="AppController">
-        <input type="file" nv-file-select uploader="uploader"/>
+        <input type="file" nv-file-select uploader="uploader"/><br/>
         <ul>
-            <li ng-repeat="item in uploader.queue">{{ item.file.name }}</li>
+            <li ng-repeat="item in uploader.queue">
+                Name: <span ng-bind="item.file.name"></span><br/>
+                <button ng-click="item.upload()">upload</button>
+            </li>
         </ul>
     </div>
 </div>
