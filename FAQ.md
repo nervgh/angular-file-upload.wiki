@@ -22,6 +22,7 @@ uploader.onBeforeUploadItem(function(item) {/* your code here */});
 // or
 item.onBeforeUpload(function() {/* your code here */});
 ```
+See [#225](https://github.com/nervgh/angular-file-upload/issues/225)
 
 #### 3. I need custom options. Are there they?
 Yes. See [directives API](https://github.com/nervgh/angular-file-upload/wiki/Module-API#directives).
