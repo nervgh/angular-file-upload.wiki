@@ -71,3 +71,11 @@ uploader.bind('completeall', function(event) {});
 uploader.onCompleteAll = function() {};
 // --------------------
 ```
+
+## 7. Rename CSS classes
+```css
+// --------------------
+ng-file-over {...};
+nv-file-over {...};
+// --------------------
+```
