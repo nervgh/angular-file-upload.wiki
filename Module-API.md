@@ -59,7 +59,7 @@ uploader.filters.push({name:'filterName2', fn:function() {/* your code here */}}
 - **cancelItem** `function(value) {`: Cancels uploading of item, where `value` is `{FileItem}` or index of item.
 - **uploadAll** `function() {`: Upload all pending items on the queue.
 - **cancelAll** `function() {`: Cancels all current uploads.
-- **destory** `function() {`: Destroys a uploader.
+- **destroy** `function() {`: Destroys a uploader.
 - **isFile** `function(value) {return {Boolean};}`: Returns true if value is `{File}`.
 - **isFileLikeObject** `function(value) {return {Boolean};}`: Returns true if value is `{FileLikeObject}`.
 - **getIndexOfItem** `function({FileItem}) {return {Number};}`: Returns the index of the `{FileItem}` queue element.
