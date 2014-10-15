@@ -95,3 +95,5 @@ See [#207](https://github.com/nervgh/angular-file-upload/issues/207), [#208](htt
 
 #### 7. How do I add in the queue previously uploaded files?
 See [#211](https://github.com/nervgh/angular-file-upload/issues/211)
+
+#### 8. How do I upload several files in one request?
