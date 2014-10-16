@@ -96,5 +96,5 @@ See [#207](https://github.com/nervgh/angular-file-upload/issues/207), [#208](htt
 #### 7. How do I add in the queue previously uploaded files?
 See [#211](https://github.com/nervgh/angular-file-upload/issues/211)
 
-#### 8. I have error _"Uploader must be an instance of FileUploader"_
+#### 8. I have error _"Uploader must be an instance of FileUploader"_. How fix it?
 See [#183](https://github.com/nervgh/angular-file-upload/issues/183)
