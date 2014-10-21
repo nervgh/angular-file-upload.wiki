@@ -5,7 +5,7 @@ When files are selected or dropped into the component, one or more filters are a
 
 # Requires
 - The [AngularJS](https://github.com/angular/angular.js) framework
-- ES5 (Object.create, Array.indexOf, Array.filter, Array.every, Function.bind, Date.now) A [shim & sham](https://github.com/es-shims/es5-shim) is provided for older browsers.
+- ES5 (Object.create, Array.prototype.indexOf, Array.prototype.filter, Array.prototype.every, Function.prototype.bind, String.prototype.trim, Date.now) A [shim & sham](https://github.com/es-shims/es5-shim) is provided for older browsers.
 
 # Includes
 
