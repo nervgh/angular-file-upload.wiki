@@ -98,3 +98,7 @@ See [#211](https://github.com/nervgh/angular-file-upload/issues/211)
 
 #### 8. I have error _"Uploader must be an instance of FileUploader"_. How fix it?
 See [#183](https://github.com/nervgh/angular-file-upload/issues/183)
+
+#### 9. My files aren't showing up in the Simple example. What can I do?
+Make sure that the /uploads directory has the correct permissions. 
+In Linux the Octal 0777 will work.
