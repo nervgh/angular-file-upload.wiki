@@ -24,7 +24,7 @@ item.onBeforeUpload(function() {/* your code here */});
 ```
 See [#225](https://github.com/nervgh/angular-file-upload/issues/225)
 
-#### 3. I need custom options. Are there they?
+#### 3. I need custom options. Are there any?
 Yes. See [directives API](https://github.com/nervgh/angular-file-upload/wiki/Module-API#directives).
 
 #### 4. "No file chosen" or "Re-add same file"
