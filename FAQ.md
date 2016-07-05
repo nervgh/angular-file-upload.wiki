@@ -103,4 +103,5 @@ See [#183](https://github.com/nervgh/angular-file-upload/issues/183)
 Make sure that the /uploads directory has the correct permissions. 
 In Linux the Octal 0777 will work.
 
-### 10. How can I use my $resource API services to upload files? Should I point the JS file in URL or what needs to done ? 
+### 10. If I Limited Queue to 1, It has some terrible problem
+https://github.com/nervgh/angular-file-upload/issues/649#issuecomment-230588745
