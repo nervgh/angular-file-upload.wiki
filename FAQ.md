@@ -105,3 +105,7 @@ In Linux the Octal 0777 will work.
 
 ### 10. If I Limited Queue to 1, It has some terrible problem
 https://github.com/nervgh/angular-file-upload/issues/649#issuecomment-230588745
+
+### 11. Performance issues
+https://github.com/nervgh/angular-file-upload/issues/687
+
