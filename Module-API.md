@@ -110,7 +110,7 @@ uploader.filters.push({name:'filterName2', fn:function() {/* your code here */}}
 - **onSuccess** `function(response, status, headers) {`: On file successfully uploaded
 - **onError** `function(response, status, headers) {`: On upload error
 - **onCancel** `function(response, status, headers) {` - On cancel uploading
-- **onComplete** `function(response, status, headers) {`: On file upload complete (independently of the sucess of the operation)
+- **onComplete** `function(response, status, headers) {`: On file upload complete (independently of the success of the operation)
 
 # Filters
 
