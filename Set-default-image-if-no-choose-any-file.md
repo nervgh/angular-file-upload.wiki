@@ -1,0 +1,1 @@
+I want show a default image(url) in prevew if no image had choose. how i do that?
