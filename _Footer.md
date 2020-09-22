@@ -13,4 +13,6 @@ checkout my website about magic cards [https://limitedspoiler.com](https://limit
 ░░░░░░▀▄▄▄▄▄█▄▄▄▄▄▄▄▄▄▄▄▀▄  
 ░░░░░░░░░░░▌▌▌▌░░░░░  
 ░░░░░░░░░░░▌▌░▌▌░░░░░  
-░░░░░░░░░▄▄▌▌▄▌▌░░░░░  
+░░░░░░░░░▄▄▌▌▄▌▌░░░░░
+
+Hi, Alex! Nice game!  
